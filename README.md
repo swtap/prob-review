@@ -1,5 +1,7 @@
 # 概率论与数理统计 · 知识点复习（多页站点）
 
+在线：<https://swtap.github.io/prob-review/>　仓库：<https://github.com/swtap/prob-review>
+
 - `index.html`：首页，选章节 / 看收藏
 - `ch1.html`–`ch4.html`：四章章页（主线 + 知识点列表）
 - `card-c1-1.html` … `card-c4-6.html`：22 个知识点
