@@ -1,0 +1,16 @@
+{
+ "name": "概率论与数理统计 · 知识点复习",
+ "short_name": "概率论复习",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f6f7f9",
+ "theme_color": "#2b5d9e",
+ "icons": [
+  {
+   "src": "assets/favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
